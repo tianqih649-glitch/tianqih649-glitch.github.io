@@ -1,0 +1,103 @@
+/*
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(data:font/woff2;base64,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) format('woff2');
+  unicode-range: U+20, U+2e, U+48, U+54, U+61, U+68-69, U+6e-6f, U+71, U+74;
+}

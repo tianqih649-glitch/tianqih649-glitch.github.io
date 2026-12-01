@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1429">
+  <meta name="description" content="Tianqi Hao’s personal homepage, with an interactive night sky over XJTLU’s Taicang campus.">
+  <title>Tianqi Hao</title>
+  <link rel="stylesheet" href="typeface.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="stars.js" defer></script>
+</head>
+<body>
+  <div class="night">
+    <div class="sky-color" aria-hidden="true"></div>
+    <img class="landscape" src="taicang-campus.webp" width="2160" height="810"
+      alt="A night illustration of XJTLU’s Taicang campus. The broad E-Loop roof crosses U-shaped teaching buildings around the central waterway.">
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <header class="masthead">
+      <button id="motion" type="button" aria-label="Animate stars" aria-pressed="true" hidden>
+        <span class="switch" aria-hidden="true"></span>
+        <span data-motion-label>Motion on</span>
+      </button>
+    </header>
+
+    <main>
+      <div class="identity">
+        <p class="place">Taicang, China</p>
+        <h1>Tianqi Hao</h1>
+        <a class="profile" href="https://github.com/tianqih649-glitch">My GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

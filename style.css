@@ -1,0 +1,163 @@
+:root {
+  color-scheme: dark;
+  --midnight: #0c1429;
+  --ivory: #fbefdf;
+  --peach: #f5bea8;
+  --pale: #d4d5df;
+  --edge: clamp(1.35rem, 6vw, 7rem);
+  --display: "Cormorant Garamond", Georgia, serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--midnight); color: var(--ivory); font-family: var(--sans); }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--peach); outline-offset: 6px; }
+::selection { background: #f5bea8; color: #201b2d; }
+[hidden] { display: none !important; }
+
+.night {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+.sky-color {
+  position: absolute;
+  inset: 0;
+  z-index: -4;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 52% 39% at 74% 34%, #37344f80, transparent 94%),
+    radial-gradient(ellipse 75% 32% at 18% 64%, #6a475c70, transparent 95%),
+    linear-gradient(174deg, #091226 2%, #18223c 42%, #393653 72%, #151a2a 100%);
+}
+.landscape {
+  position: absolute;
+  z-index: -3;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 62%;
+  object-fit: cover;
+  object-position: center 63%;
+  pointer-events: none;
+  mask-image: linear-gradient(to bottom, transparent 0, #000 23%);
+}
+.night::after {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  pointer-events: none;
+  inset: 0;
+  background: linear-gradient(to top, #070d1dd9 0, #080e1e6e 7%, transparent 19%);
+}
+#stars {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -1;
+}
+.masthead {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: clamp(4.8rem, 11vh, 7rem);
+  margin-inline: var(--edge);
+}
+#motion {
+  display: inline-flex;
+  align-items: center;
+  gap: .62rem;
+  min-height: 2.75rem;
+  border: none;
+  background: transparent;
+  padding: .4rem 0 .4rem .65rem;
+  color: var(--pale);
+  font-size: .82rem;
+  letter-spacing: .035em;
+  cursor: pointer;
+}
+#motion:hover { color: var(--ivory); }
+.switch {
+  width: 1.7rem;
+  height: .94rem;
+  display: flex;
+  align-items: center;
+  border: 1px solid #d1cbd099;
+  padding: 2px;
+  border-radius: 1rem;
+}
+.switch::before {
+  content: "";
+  width: .52rem;
+  height: .52rem;
+  border-radius: 50%;
+  background: #aaaabd;
+}
+#motion[aria-pressed="true"] .switch { border-color: #edc1b0b3; }
+#motion[aria-pressed="true"] .switch::before { background: var(--peach); margin-left: auto; }
+
+main {
+  display: flex;
+  align-items: flex-start;
+  margin-inline: var(--edge);
+  padding: clamp(2.3rem, 9.5vh, 8rem) 0 clamp(9rem, 22vh, 19rem);
+}
+.identity { max-width: 100%; }
+.place {
+  margin: 0;
+  color: #ded6dc;
+  font-size: .69rem;
+  font-weight: 600;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+h1 {
+  margin: .75rem 0 1.25rem -.055em;
+  font: italic 500 clamp(5.3rem, 10.7vw, 12rem)/.95 var(--display);
+  letter-spacing: -.053em;
+}
+.profile {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4rem;
+  min-height: 2.75rem;
+  border-bottom: 1px solid #d3c0b7ab;
+  padding: .3rem 0;
+  color: var(--ivory);
+  font-size: .9rem;
+  letter-spacing: .025em;
+}
+.profile span { color: var(--peach); font-size: 1.25rem; }
+.profile:hover { color: var(--peach); }
+
+@media (max-width: 42rem) {
+  :root { --edge: clamp(1.4rem, 7vw, 2.5rem); }
+  .masthead { min-height: 4.8rem; }
+  main { padding-top: clamp(3rem, 11vh, 7rem); padding-bottom: 13rem; }
+  h1 { font-size: clamp(3.6rem, 18.85vw, 6.9rem); margin-top: .95rem; }
+  .landscape {
+    height: min(59vw, 60svh);
+    bottom: 5svh;
+    object-position: 63% bottom;
+    mask-image: linear-gradient(to bottom, transparent, #000 28%, #000 88%, transparent);
+  }
+}
+@media (max-height: 36rem) and (orientation: landscape) {
+  .masthead { min-height: 3.6rem; }
+  main { padding-block: 1rem 3rem; }
+  h1 { font-size: clamp(4rem, 8vw, 6.5rem); }
+  .landscape {
+    height: 64%;
+    bottom: 0;
+    object-position: center 63%;
+    mask-image: linear-gradient(to bottom, transparent, #000 23%);
+  }
+}
